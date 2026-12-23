@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MLV7LYGXP6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MLV7LYGXP6');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2026年の半導体市場は1.8兆ドルで、過半はメモリー。設計・製造・メモリー・装置・素材の6層で、営業利益率を比べると、メモリーは約8割、ウエハは赤字。「足りない」と「儲かる」は別、を決算で確認。">
+<title>半導体のサプライチェーン｜AIの利益は、どの層が取っているか - みんなでFIRE</title>
+<!-- icons -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- /icons -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Noto Sans JP', 'Inter', sans-serif;
+    color: #111827;
+    background: #fff;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  ul, ol { list-style: none; }
+
+  /* ===== Utilities ===== */
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .container-sm { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+  .grad-text {
+    background: linear-gradient(135deg, #ff3d6e 0%, #ff1f5a 50%, #d61f4a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+  .logo-text .grad-text {
+    background: linear-gradient(90deg, #e91e63 0%, #9c27b0 60%, #6a1b9a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    font-weight: 900;
+  }
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    color: #ec4899;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  /* ===== Nav ===== */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #fff;
+    border-bottom: 1px solid #f3f4f6;
+  }
+  .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo { display: flex; align-items: center; gap: 8px; }
+  .logo-icon {
+    width: 32px; height: 32px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-icon svg { width: 100%; height: 100%; }
+  .logo-text { font-weight: 700; font-size: 17px; white-space: nowrap; }
+  .nav-links { display: flex; gap: 32px; font-size: 14px; font-weight: 500; }
+  .nav-links a { color: #374151; transition: color 0.2s; }
+  .nav-links a:hover { color: #ec4899; }
+  .nav-actions { display: flex; gap: 12px; align-items: center; }
+  .login { font-size: 14px; font-weight: 600; }
+  .btn-primary {
+    padding: 10px 18px;
+    background: #111827;
+    color: #fff;
+    border-radius: 9999px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: #1f2937; }
+
+  /* ===== Doc Hero ===== */
+  .doc-hero {
+    padding: 80px 0 32px;
+    background: #fff;
+    border-bottom: 1px solid #f3f4f6;
+  }
+  .doc-hero .eyebrow {
+    font-size: 11px;
+    color: #9ca3af;
+    letter-spacing: 0.16em;
+    margin-bottom: 12px;
+  }
+  .doc-hero h1 {
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: #111827;
+    margin-bottom: 12px;
+  }
+  .doc-hero p.subtitle {
+    font-size: 14px;
+    color: #6b7280;
+  }
+
+  /* ===== Doc Body ===== */
+  .doc-body {
+    padding: 48px 0 120px;
+  }
+  .doc-meta {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #f3f4f6;
+  }
+  .doc-meta div { margin-bottom: 2px; }
+  .doc-meta div:last-child { margin-bottom: 0; }
+  .doc-meta b { color: #374151; font-weight: 600; margin-right: 4px; }
+  .doc-body h2 {
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #111827;
+    margin: 48px 0 16px;
+  }
+  .doc-body h2:first-of-type { margin-top: 0; }
+  .doc-body h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111827;
+    margin: 28px 0 10px;
+  }
+  .doc-body p {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.85;
+    margin-bottom: 14px;
+  }
+  .doc-body p b { color: #111827; font-weight: 700; }
+  .doc-body ol {
+    margin: 12px 0 20px;
+    padding-left: 24px;
+    list-style: decimal;
+  }
+  .doc-body ol > li {
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #374151;
+    padding-left: 4px;
+  }
+  .doc-body ol > li::marker {
+    color: #6b7280;
+    font-weight: 500;
+  }
+  .doc-body ul {
+    margin: 6px 0 14px;
+    padding-left: 0;
+  }
+  .doc-body ul li {
+    position: relative;
+    padding-left: 16px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.75;
+  }
+  .doc-body ul li::before {
+    content: '・';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #9ca3af;
+  }
+  .doc-body ul.sub-list {
+    margin-left: 24px;
+  }
+
+  /* ===== Table ===== */
+  .doc-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 32px;
+    font-size: 13px;
+  }
+  .doc-table thead th {
+    padding: 10px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    color: #6b7280;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #e5e7eb;
+    background: #fff;
+  }
+  .doc-table tbody td {
+    padding: 14px 16px;
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.75;
+    border-bottom: 1px solid #f3f4f6;
+    vertical-align: top;
+  }
+  .doc-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+  .doc-table tbody td:first-child {
+    width: 30%;
+    font-weight: 600;
+    color: #111827;
+    padding-right: 24px;
+  }
+  .doc-table tbody td b {
+    font-weight: 600;
+    color: #111827;
+  }
+
+  /* ===== Related Links ===== */
+  .related-links {
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid #f3f4f6;
+  }
+  .related-links h3 {
+    font-size: 11px;
+    font-weight: 600;
+    color: #9ca3af;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .related-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 28px;
+  }
+  .related-grid a {
+    font-size: 14px;
+    color: #374151;
+    transition: color 0.2s;
+  }
+  .related-grid a:hover {
+    color: #ec4899;
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    background: #fff;
+    border-top: 1px solid #f3f4f6;
+    padding: 64px 0 32px;
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
+  .footer-brand p { font-size: 11px; color: #6b7280; line-height: 1.7; margin-top: 12px; }
+  .footer-col .footer-head { font-size: 10px; color: #9ca3af; font-weight: 700; letter-spacing: 0.2em; margin-bottom: 12px; }
+  .footer-col ul li { font-size: 12px; color: #4b5563; margin-bottom: 8px; }
+  .footer-col ul li a:hover { color: #ec4899; }
+  .footer-bottom {
+    max-width: 1200px; margin: 48px auto 0; padding: 24px 24px 0;
+    border-top: 1px solid #f3f4f6; display: flex; justify-content: space-between;
+    font-size: 11px; color: #9ca3af;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .doc-hero h1 { font-size: 28px; }
+    .doc-body h2 { font-size: 17px; }
+    .nav-links { display: none; }
+    .related-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .footer-bottom { flex-direction: column; gap: 8px; }
+  }
+
+  /* ===== Article ===== */
+  .art-hero { padding: 72px 0 28px; border-bottom: 1px solid #f3f4f6; }
+  .art-hero .eyebrow { font-size: 11px; color: #ec4899; letter-spacing: 0.16em; margin-bottom: 12px; }
+  .art-hero h1 { font-family: 'Inter','Noto Sans JP',sans-serif; font-size: 34px; font-weight: 900; line-height: 1.3; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .art-hero .subtitle { font-size: 15px; color: #6b7280; line-height: 1.7; }
+  .art-meta { margin-top: 18px; font-size: 12px; color: #9ca3af; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .art-meta b { color: #6b7280; font-weight: 600; }
+  .art-note { margin-top: 20px; padding: 14px 16px; background: #fdf2f8; border-radius: 12px; font-size: 12.5px; color: #6b7280; line-height: 1.8; }
+  .art-note b { color: #be185d; }
+  .art-summary { background: #f9fafb; border-radius: 16px; padding: 22px 24px; margin: 8px 0 8px; }
+  .art-summary h2 { margin: 0 0 12px !important; font-size: 15px !important; }
+  .art-summary ul li { font-size: 14.5px; color: #374151; }
+  .doc-body.art h2 { margin-top: 44px; }
+  .doc-body.art h2:first-of-type { margin-top: 28px; }
+  .doc-body.art p { font-size: 15px; line-height: 1.95; }
+  .doc-body.art ul li { font-size: 14.5px; }
+  .tbl-wrap { overflow-x: auto; margin: 16px 0 24px; -webkit-overflow-scrolling: touch; }
+  .art-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
+  .art-table th { text-align: left; font-size: 11px; color: #6b7280; font-weight: 700; letter-spacing: .04em; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+  .art-table td { padding: 12px; border-bottom: 1px solid #f3f4f6; vertical-align: top; line-height: 1.7; color: #374151; }
+  .art-table td:first-child { font-weight: 700; color: #111827; }
+  .art-table td.num { text-align: right; font-family: 'Inter',sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .art-table.ms td:first-child { min-width: 150px; }
+  .art-fig { font-size: 12px; color: #9ca3af; margin-top: -10px; }
+  .fig { margin: 26px 0 32px; padding: 18px 18px 14px; background: #fff; border: 1px solid #f3f4f6; border-radius: 16px; box-shadow: 0 8px 24px rgba(17,24,39,.04); }
+  .fig-title { font-size: 13.5px; font-weight: 800; color: #111827; margin-bottom: 10px; line-height: 1.5; }
+  .fig svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .fig svg text { font-family: 'Noto Sans JP','Inter',sans-serif; }
+  .fig figcaption { font-size: 11.5px; color: #9ca3af; line-height: 1.8; margin-top: 8px; }
+  .fig figcaption b { color: #6b7280; }
+  .fig-note { font-size: 10.5px; color: #9ca3af; margin: 2px 0 0; }
+  .art-cta { margin-top: 48px; padding: 24px; border-radius: 16px; background: linear-gradient(135deg,#fff0f5,#ffe4ec); }
+  .art-cta h3 { margin: 0 0 8px; font-size: 16px; }
+  .art-cta p { margin: 0 0 14px; font-size: 14px; }
+  .art-cta a.btn { display: inline-block; padding: 10px 18px; background: #111827; color: #fff; border-radius: 9999px; font-size: 13px; font-weight: 700; }
+  .src-list li { font-size: 13px !important; word-break: break-all; }
+  .src-list a { color: #be185d; text-decoration: underline; }
+  .art-cards { display: grid; gap: 16px; margin-top: 8px; }
+  .art-card { display: block; padding: 22px 24px; border: 1px solid #f3f4f6; border-radius: 16px; background: #fff; transition: box-shadow .2s, transform .2s; }
+  .art-card:hover { box-shadow: 0 12px 32px rgba(17,24,39,.08); transform: translateY(-2px); }
+  .art-card .tag { font-size: 10.5px; font-weight: 700; color: #ec4899; letter-spacing: .12em; }
+  .art-card h3 { margin: 6px 0 6px !important; font-size: 18px !important; line-height: 1.5; }
+  .art-card p { margin: 0 !important; font-size: 13.5px !important; color: #6b7280 !important; line-height: 1.8 !important; }
+  .doc-body ol.risk-list { list-style: none; margin: 0 0 8px; padding: 0; border-top: 1px solid #e5e7eb; }
+  .doc-body ol.risk-list > li { display: flex; gap: 12px; margin: 0; padding: 14px 0; border-bottom: 1px solid #e5e7eb; }
+  .risk-list .rn { flex: none; width: 24px; height: 24px; border-radius: 50%; border: 2px solid #ec4899; font: 700 12px/20px 'Inter',sans-serif; text-align: center; color: #111827; }
+  .risk-list .rn0 { border-color: #d1d5db; color: #9ca3af; }
+  .doc-body.art .art-fine { margin: 32px 0 0; }
+  .doc-body.art .art-fine p { margin: 0 0 4px; font-size: 11.5px; line-height: 1.8; color: #9ca3af; }
+  .risk-list b { font-size: 15px; color: #111827; }
+  .risk-list .rr { display: block; margin-top: 1px; font-size: 11px; font-weight: 700; color: #ec4899; }
+  .risk-list p { margin: 4px 0 0 !important; font-size: 13.5px !important; line-height: 1.75 !important; color: #374151; }
+  @media (max-width: 768px) {
+    .art-hero h1 { font-size: 24px; } .art-hero { padding-top: 44px; }
+    .fig { padding: 14px 10px 12px; }
+    .fig svg text[font-size="8.5"], .fig svg text[font-size="9"], .fig svg text[font-size="9.5"], .fig svg text[font-size="10"] { font-size: 11.5px; }
+    .fig svg text[font-size="10.5"], .fig svg text[font-size="11"], .fig svg text[font-size="11.5"] { font-size: 12px; }
+    .art-table.ms { min-width: 0; }
+    .art-table.ms thead { display: none; }
+    .art-table.ms, .art-table.ms tbody, .art-table.ms tr, .art-table.ms td { display: block; width: 100%; }
+    .art-table.ms { border-top: 1px solid #e5e7eb; }
+    .art-table.ms tr { border: none; border-bottom: 1px solid #e5e7eb; border-radius: 0; padding: 14px 0 12px; margin: 0; background: none; }
+    .art-table.ms td { border: none; padding: 3px 0; min-width: 0 !important; font-size: 13.5px; line-height: 1.75; }
+    .art-table.ms td:first-child { font-size: 15px; padding-bottom: 6px; }
+    .art-table.ms td:not(:first-child)::before { content: attr(data-label); flex: 0 0 6.6em; margin-right: 10px; font-size: 11px; font-weight: 700; color: #ec4899; line-height: 1.9; }
+    .art-table.ms td:not(:first-child) { display: flex; }
+    .art-table.ms td .tv { flex: 1; min-width: 0; }
+    .art-table.ms td:not(:first-child) { padding-left: 0; }
+    .art-table.ms td.num { text-align: left; white-space: normal; font-family: inherit; }
+    .art-table:not(.ms) { min-width: 0; font-size: 12.5px; }
+    .art-table:not(.ms) th, .art-table:not(.ms) td { padding: 10px 6px; }
+    .art-table:not(.ms) td.num { white-space: normal; word-break: keep-all; font-size: 12px; }
+    .art-table:not(.ms) td:first-child { min-width: 4.6em; }
+    .tbl-wrap:has(.ms) { overflow: visible; }
+  }
+
+  .heat { margin: 14px 0 6px; }
+  .heat-row { display: grid; grid-template-columns: 44px repeat(4, 1fr); gap: 4px; margin-bottom: 4px; align-items: stretch; }
+  .heat-h { font-size: 10.5px; line-height: 1.3; color: #6b7280; font-weight: 700; text-align: center; padding: 0 0 4px; align-self: end; }
+  .heat-a { font-size: 12px; font-weight: 800; color: #111827; align-self: center; }
+  .heat-c { border-radius: 8px; padding: 11px 0; text-align: center; font-size: 15px; font-weight: 800; letter-spacing: .01em; }
+  .heat-leg { font-size: 11.5px; color: #6b7280; margin: 6px 0 0; }
+  @media (min-width: 640px) { .heat-row { grid-template-columns: 56px repeat(4, 1fr); gap: 6px; } .heat-h { font-size: 12px; } .heat-c { font-size: 17px; padding: 13px 0; } }
+  .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 18px 0 8px; }
+  .tile { background: #fff; border: 1px solid #f3e8ee; border-radius: 14px; padding: 14px 14px 12px; box-shadow: 0 4px 14px rgba(17,24,39,.04); }
+  .tile-l { font-size: 12px; font-weight: 700; color: #6b7280; line-height: 1.5; }
+  .tile-v { font-size: 26px; line-height: 1.25; font-weight: 800; color: #111827; margin: 4px 0 6px; letter-spacing: -.01em; }
+  .tile-v small { font-size: 14px; font-weight: 700; margin-left: 2px; color: #4b5563; }
+  .tile-n { font-size: 11.5px; line-height: 1.7; color: #6b7280; }
+  .rcs { display: grid; gap: 12px; margin: 18px 0 14px; }
+  .rc { background: #fff; border: 1px solid #f3e8ee; border-radius: 14px; padding: 14px 16px 12px; box-shadow: 0 4px 14px rgba(17,24,39,.04); }
+  .rc-t { font-size: 14px; font-weight: 800; color: #111827; margin-bottom: 10px; }
+  .rc-g { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 14px; }
+  .rc-l { font-size: 11px; font-weight: 700; color: #6b7280; line-height: 1.4; }
+  .rc-v { font-size: 18px; font-weight: 800; color: #111827; line-height: 1.35; letter-spacing: -.01em; }
+  .rc-s { font-size: 11.5px; color: #6b7280; line-height: 1.5; }
+  .rc-m.hl .rc-v { color: #be185d; font-size: 22px; }
+  .tiles-key { display: grid; gap: 12px; margin: 18px 0 12px; }
+  .tile.key { background: linear-gradient(135deg,#fff3f8,#fff); border: 1.5px solid #f9a8d4; padding: 18px 20px 16px; box-shadow: 0 10px 26px rgba(236,72,153,.12); }
+  .tile.key .tile-l { font-size: 13px; color: #be185d; }
+  .tile.key .tile-v { font-size: 46px; line-height: 1.15; margin: 6px 0 8px; }
+  .tile.key .tile-v small { font-size: 18px; margin-left: 4px; }
+  .tile.key .tile-n { font-size: 13px; line-height: 1.75; }
+  .tiles-sm { margin-top: 0; margin-bottom: 16px; }
+  .tiles-sm .tile { padding: 12px 14px 10px; }
+  .tiles-sm .tile-l { font-size: 11.5px; }
+  .tiles-sm .tile-v { font-size: 20px; margin: 2px 0 4px; }
+  .tiles-sm .tile-v small { font-size: 12px; }
+  .tiles-sm .tile-n { font-size: 11px; }
+  .tile-n b { color: #be185d; font-weight: 700; }
+  @media (max-width: 380px) { .tile-v { font-size: 22px; } }
+  .art-hero { padding-bottom: 18px; }
+  .art-hero .subtitle { margin-bottom: 0; }
+  .doc-body.art { padding-top: 22px; }
+  .doc-body.art .pts { margin-top: 0; }
+  .doc-body.art .pts-after { margin: 4px 0 0; }
+  .doc-body.art .pts-after .art-meta { margin: 18px 0 0; }
+  .doc-body.art .pts-after .art-tags { margin: 14px 0 0; }
+  .doc-body.art .pts-after .art-note { margin-top: 16px; }
+  .doc-body.art .pts { display: grid; gap: 12px; margin: 8px 0 8px; }
+  .doc-body.art .pts .pt { background: #fff; border: 1px solid #f3e8ee; border-left: 4px solid #ec4899; border-radius: 14px; padding: 16px 18px 14px; box-shadow: 0 6px 18px rgba(17,24,39,.05); }
+  .doc-body.art .pts .pt h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.4; font-weight: 800; color: #111827; letter-spacing: -.01em; }
+  .doc-body.art .pts .pt p { margin: 0; font-size: 13.5px; line-height: 1.8; color: #4b5563; }
+  .doc-body.art .pts .pt p b { color: #111827; }
+  .art-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+  .art-tags a, .tagchip { display: inline-block; font-size: 12.5px; font-weight: 600; color: #6b7280; background: #f3f4f6; border: 1px solid #f3f4f6; border-radius: 999px; padding: 4px 12px; font-family: inherit; cursor: pointer; line-height: 1.6; }
+  .art-tags a:hover, .tagchip:hover { color: #ec4899; border-color: #fbcfe8; background: #fff; }
+  .tagchip.on { color: #fff; background: #ec4899; border-color: #ec4899; }
+  .art-card .art-tags { margin-top: 12px; }
+  .art-card .art-tags span { font-size: 12px; color: #9ca3af; font-weight: 600; }
+  .art-search { width: 100%; box-sizing: border-box; font-size: 16px; font-family: inherit; padding: 13px 16px; border: 1px solid #e5e7eb; border-radius: 12px; background: #fff; outline: none; }
+  .art-search:focus { border-color: #ec4899; box-shadow: 0 0 0 3px rgba(236,72,153,.12); }
+  .filter-label { font-size: 11px; font-weight: 700; color: #9ca3af; letter-spacing: .12em; margin: 18px 0 8px; }
+  .catchip { display: inline-block; font-size: 12.5px; font-weight: 700; color: #374151; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 5px 12px; font-family: inherit; cursor: pointer; line-height: 1.6; }
+  .catchip:hover { border-color: #fbcfe8; color: #ec4899; }
+  .catchip.on { color: #fff; background: #111827; border-color: #111827; }
+  .tagchip.more { display: none; }
+  .tagbar.open .tagchip.more { display: inline-block; }
+  .morebtn { font-size: 12.5px; font-weight: 600; color: #ec4899; background: none; border: 0; padding: 4px 6px; cursor: pointer; font-family: inherit; }
+  .loadmore { display: block; margin: 24px auto 0; font-size: 14px; font-weight: 700; color: #374151; background: #fff; border: 1px solid #e5e7eb; border-radius: 999px; padding: 11px 28px; cursor: pointer; font-family: inherit; }
+  .loadmore:hover { border-color: #fbcfe8; color: #ec4899; }
+  .tagbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 20px; }
+  .art-count { font-size: 13px; color: #9ca3af; margin: 0 0 12px; }
+  .related-grid.col { flex-direction: column; flex-wrap: nowrap; gap: 10px; }
+  .related-grid.col a::before { content: '・'; color: #ec4899; }
+  .rel-articles + .related-links { margin-top: 32px; }
+  .art-cta .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+  .art-cta a.btn.ghost, .art-cta span.btn.ghost { background: #fff; color: #111827; border: 1px solid #e5e7eb; }
+  .art-cta span.btn.ghost { display: inline-block; padding: 10px 18px; border-radius: 9999px; font-size: 13px; font-weight: 700; color: #6b7280; }
+  .art-sns { margin: 14px 0 0; font-size: 13px; color: #6b7280; }
+  .art-sns a { text-decoration: underline; color: inherit; }
+  .art-empty { display: none; padding: 32px 0; text-align: center; color: #9ca3af; font-size: 14px; }
+</style>
+<link rel="canonical" href="https://fire-app.jp/articles/semi-supply-chain.html">
+<link rel="alternate" type="application/rss+xml" title="みんなでFIRE コラム" href="https://fire-app.jp/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="みんなでFIRE">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="半導体のサプライチェーン｜AIの利益は、どの層が取っているか">
+<meta property="og:description" content="2026年の半導体市場は1.8兆ドルで、過半はメモリー。設計・製造・メモリー・装置・素材の6層で、営業利益率を比べると、メモリーは約8割、ウエハは赤字。「足りない」と「儲かる」は別、を決算で確認。">
+<meta property="og:url" content="https://fire-app.jp/articles/semi-supply-chain.html">
+<meta property="og:image" content="https://fire-app.jp/articles/og/semi-supply-chain.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fire-app.jp/articles/og/semi-supply-chain.jpg">
+<meta name="twitter:title" content="半導体のサプライチェーン｜AIの利益は、どの層が取っているか">
+<meta name="twitter:description" content="2026年の半導体市場は1.8兆ドルで、過半はメモリー。設計・製造・メモリー・装置・素材の6層で、営業利益率を比べると、メモリーは約8割、ウエハは赤字。「足りない」と「儲かる」は別、を決算で確認。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "半導体のサプライチェーン｜AIの利益は、どの層が取っているか", "description": "2026年の半導体市場は1.8兆ドルで、過半はメモリー。設計・製造・メモリー・装置・素材の6層で、営業利益率を比べると、メモリーは約8割、ウエハは赤字。「足りない」と「儲かる」は別、を決算で確認。", "inLanguage": "ja", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://fire-app.jp/articles/semi-supply-chain.html"}, "author": {"@type": "Organization", "name": "みんなでFIRE", "url": "https://fire-app.jp/", "sameAs": ["https://x.com/FIRE_app_jp", "https://www.threads.com/@fire_app_jp"]}, "publisher": {"@type": "Organization", "name": "みんなでFIRE", "url": "https://fire-app.jp/", "sameAs": ["https://x.com/FIRE_app_jp", "https://www.threads.com/@fire_app_jp"]}, "articleSection": "テーマ・技術", "keywords": ["米国株", "日本株", "テクノロジー"], "image": ["https://fire-app.jp/articles/og/semi-supply-chain.jpg"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "みんなでFIRE", "item": "https://fire-app.jp/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://fire-app.jp/articles/index.html"}, {"@type": "ListItem", "position": 3, "name": "半導体のサプライチェーン｜AIの利益は、どの層が取っているか", "item": "https://fire-app.jp/articles/semi-supply-chain.html"}]}</script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 120 143" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M55.2859 1.95262C57.8894 -0.650873 62.1105 -0.650875 64.714 1.95262C67.3175 4.55612 67.3175 8.77722 64.714 11.3807L50.5719 25.5228L60 34.9509L74.1421 20.8088C76.7456 18.2053 80.9667 18.2053 83.5702 20.8088C86.1737 23.4123 86.1737 27.6334 83.5702 30.2369L69.4281 44.379L83.5702 58.5212C96.5877 71.5386 96.5877 92.6441 83.5702 105.662C70.5527 118.679 49.4472 118.679 36.4297 105.662C23.4123 92.6441 23.4123 71.5386 36.4297 58.5212C39.0332 55.9177 43.2543 55.9177 45.8578 58.5212C48.4613 61.1247 48.4613 65.3458 45.8578 67.9493C38.0473 75.7597 38.0473 88.423 45.8578 96.2335C53.6683 104.044 66.3316 104.044 74.1421 96.2335C81.9526 88.423 81.9526 75.7597 74.1421 67.9493L41.1438 34.9509L27.0017 49.0931C8.77719 67.3175 8.77719 96.8652 27.0017 115.09C45.2261 133.314 74.7738 133.314 92.9983 115.09C111.223 96.8652 111.223 67.3175 92.9983 49.0931C90.3948 46.4896 90.3948 42.2685 92.9983 39.665C95.6018 37.0615 99.8229 37.0615 102.426 39.665C125.858 63.0964 125.858 101.086 102.426 124.518C78.9949 147.949 41.005 147.949 17.5736 124.518C-5.85789 101.086 -5.85789 63.0964 17.5736 39.665L55.2859 1.95262Z" fill="url(#logoGradPrivacy)"/>
+          <defs>
+            <linearGradient id="logoGradPrivacy" x1="-1.35284" y1="144.239" x2="79.6472" y2="-42.2614" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FF6B9D"/>
+              <stop offset="0.38" stop-color="#E91E63"/>
+              <stop offset="0.72" stop-color="#9C27B0"/>
+              <stop offset="1" stop-color="#6A1B9A"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span class="logo-text">みんなで<span class="grad-text">FIRE</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">トップ</a>
+      <a href="../features.html">機能紹介</a>
+      <a href="index.html" class="active">コラム</a>
+    </div>
+  </div>
+</nav>
+
+<section class="art-hero">
+  <div class="container-sm">
+    <div class="eyebrow">COLUMN · テーマ・技術</div>
+    <h1>半導体のサプライチェーン</h1>
+    <p class="subtitle">AIの利益は、どの層が取っているか</p>
+
+
+  </div>
+</section>
+
+<section class="doc-body art">
+  <div class="container-sm">
+    <div class="pts"><div class="pt"><h3>2026年の市場は1.8兆ドル、過半はメモリー</h3><p class="pt-d"><b>2026年の世界の半導体市場は1.8兆ドル（前年比+127%）で、メモリーが1兆ドル超です。</b>市場の過半を、メモリーが占める見通しです（WSTS、12月1日）。</p></div><div class="pt"><h3>営業利益率はメモリー約8割、ウエハは赤字</h3><p class="pt-d"><b>同じAIブームでも、営業利益率は層で大きく違います。</b>メモリーは約8割（Micron 82.9%、キオクシア80.4%）、NVIDIAとTSMCは6〜7割、装置は3〜5割、シリコンウエハのSUMCOは営業赤字です。</p></div><div class="pt"><h3>「足りない」と「儲かる」は別</h3><p class="pt-d"><b>「足りない層」が、儲かる層とは限りません。</b>SUMCOは、300mmウエハが「要求量に応えられない状況」と説明しますが、利益は出ていません。</p></div></div>
+    <div class="pts-after"><div class="art-meta"><span><b>作成</b> 2026年12月23日</span><span><b>情報の時点</b> 2026年12月23日時点</span></div>
+<div class="art-tags"><a href="index.html?tag=米国株">#米国株</a><a href="index.html?tag=日本株">#日本株</a><a href="index.html?tag=テクノロジー">#テクノロジー</a></div>
+<div class="art-note"><b>この記事について</b>　特定の銘柄の売買を勧めるものではなく、公開資料の内容と「長期で何を見ればよいか」を整理した情報提供です。数値・時期は会社の開示資料に基づき、末尾の出典で確認できます。投資の判断はご自身の責任でお願いします。　この記事は、公開資料をもとにAIが作成しています。誤りに気づかれた場合は、support@fire-app.jpまでお知らせください。</div></div>
+
+    <h2>1. 半導体は、6つの層でできている</h2>
+    <p>AI向けの半導体は、1社では作れません。設計から素材まで、層ごとに、別の会社が担っています。</p>
+    <div class="tbl-wrap"><table class="art-table ms"><thead><tr><th>層</th><th>何をするか</th><th>代表的な企業</th></tr></thead><tbody><tr><td data-label="層"><span class="tv">① 設計</span></td><td data-label="何をするか"><span class="tv">チップの回路を設計する（工場は持たない）</span></td><td data-label="代表的な企業"><span class="tv">NVIDIA、AMD、Broadcom　→ <a href="nvidia-q3-fy2027.html">NVIDIA決算</a></span></td></tr><tr><td data-label="層"><span class="tv">② 製造（前工程）</span></td><td data-label="何をするか"><span class="tv">設計図どおりに、ウエハ上にチップを作る</span></td><td data-label="代表的な企業"><span class="tv">TSMC、Samsung、Intel</span></td></tr><tr><td data-label="層"><span class="tv">③ メモリー</span></td><td data-label="何をするか"><span class="tv">データを記憶するチップ（DRAM・NAND・HBM）。設計も製造も自社</span></td><td data-label="代表的な企業"><span class="tv">Micron、SK hynix、Samsung、キオクシア　→ <a href="kioxia-q2-fy2027.html">キオクシア決算</a></span></td></tr><tr><td data-label="層"><span class="tv">④ 製造装置</span></td><td data-label="何をするか"><span class="tv">露光・成膜・エッチング・検査など、工場の機械</span></td><td data-label="代表的な企業"><span class="tv">ASML、東京エレクトロン、アドバンテスト、レーザーテック　→ <a href="semi-equipment-3.html">装置3社の比較</a></span></td></tr><tr><td data-label="層"><span class="tv">⑤ 素材</span></td><td data-label="何をするか"><span class="tv">シリコンウエハ、感光材（フォトレジスト）、ガスなど</span></td><td data-label="代表的な企業"><span class="tv">SUMCO、信越化学、JSR</span></td></tr><tr><td data-label="層"><span class="tv">⑥ 後工程</span></td><td data-label="何をするか"><span class="tv">チップの切り出し、組み立て（パッケージ）、最終検査</span></td><td data-label="代表的な企業"><span class="tv">（装置は④の一部、受託は専業各社）</span></td></tr></tbody></table></div>
+    <p class="art-fig">層の分け方と代表企業は、当サイトの整理です。1社が複数の層にまたがる場合があります（メモリーは、設計も製造も自社）。</p>
+
+    <h2>2. 2026年の市場は、メモリーが過半</h2>
+    <p>世界半導体市場統計（WSTS）の2026年秋の予測（12月1日）は、前の予測（春）から、大きく上方修正されました。2026年は約2,920億ドル、成長率で37ポイント引き上げられ、<b>1.8兆ドル</b>です。</p>
+    <div class="tiles-key"><div class="tile key"><div class="tile-l">2026年の世界市場（WSTS予測）</div><div class="tile-v">1.8<small>兆ドル</small></div><div class="tile-n">前年比+127%。2027年は2.6兆ドル（+44.1%）</div></div><div class="tile key"><div class="tile-l">うちメモリー</div><div class="tile-v">1<small>兆ドル超</small></div><div class="tile-n">前年比+345%。2027年は1.5兆ドル超</div></div></div><div class="tiles tiles-sm"><div class="tile"><div class="tile-l">うちロジック</div><div class="tile-v">4,640<small>億ドル</small></div><div class="tile-n">前年比+55%。2027年は7,000億ドルに近づく見通し</div></div></div>
+    <ul>
+      <li>メモリーの市場は、<b>前年比+345%</b>で、1兆ドルを超える見通しです。<b>半導体全体の過半は、メモリー</b>になります。</li>
+      <li>AI向けのGPUなどを含むロジックは、+55%で4,640億ドルです。</li>
+      <li>アナログ+20%、個別半導体+16%、光半導体+11%、センサー約+1%（いずれも2026年）。<b>AIの外の分野は、伸びが小さい</b>ことが分かります。</li>
+      <li>キオクシアは、売上が増えた主な理由を、<b>販売単価の大幅な上昇</b>と説明しています（<a href="kioxia-q2-fy2027.html">決算の記事</a>）。</li>
+    </ul>
+    <p class="art-fig">WSTSの予測は、予測です。2025年の実績の値は、この発表の本文にはありません。メモリーの「1兆ドル超」は、本文の表現のままです。</p>
+
+    <h2>3. 同じブームでも、利益率は層で違う</h2>
+    <p>市場の大きさと、利益の取り分は、別の話です。直近の決算で、各層の代表的な企業の営業利益率を並べました。</p>
+    <figure class="fig"><div class="fig-title">同じAIブームでも、営業利益率はこれだけ違う（直近の決算）</div><svg viewBox="0 0 420 295" role="img" xmlns="http://www.w3.org/2000/svg"><line x1="158" y1="6" x2="158" y2="289" stroke="#e5e7eb" stroke-width="1"/><text x="150.0" y="21.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >Micron</text><text x="150.0" y="33.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >メモリー</text><rect x="158" y="12" width="207.2" height="19" rx="3" fill="#ec4899"/><text x="370.2" y="26.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >82.9%</text><text x="150.0" y="52.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >キオクシア</text><text x="150.0" y="64.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >メモリー</text><rect x="158" y="43" width="201.0" height="19" rx="3" fill="#ec4899"/><text x="364.0" y="57.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >80.4%</text><text x="150.0" y="83.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >NVIDIA</text><text x="150.0" y="95.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >設計（GPU）</text><rect x="158" y="74" width="167.2" height="19" rx="3" fill="#64748b"/><text x="330.2" y="88.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >66.9%</text><text x="150.0" y="114.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >TSMC</text><text x="150.0" y="126.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >製造（ファウンドリ）</text><rect x="158" y="105" width="146.8" height="19" rx="3" fill="#64748b"/><text x="309.8" y="119.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >58.7%</text><text x="150.0" y="145.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >アドバンテスト</text><text x="150.0" y="157.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >装置（検査）</text><rect x="158" y="136" width="135.0" height="19" rx="3" fill="#64748b"/><text x="298.0" y="150.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >54.0%</text><text x="150.0" y="176.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >レーザーテック</text><text x="150.0" y="188.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >装置（検査）</text><rect x="158" y="167" width="97.8" height="19" rx="3" fill="#64748b"/><text x="260.8" y="181.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >39.1%</text><text x="150.0" y="207.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >東京エレクトロン</text><text x="150.0" y="219.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >装置（製造）</text><rect x="158" y="198" width="76.0" height="19" rx="3" fill="#64748b"/><text x="239.0" y="212.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >30.4%</text><text x="150.0" y="238.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >AMD</text><text x="150.0" y="250.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >設計（GPU・CPU）</text><rect x="158" y="229" width="53.0" height="19" rx="3" fill="#64748b"/><text x="216.0" y="243.0" font-size="12" text-anchor="start" fill="#111827" font-weight="700" >21.2%</text><text x="150.0" y="269.0" font-size="12" text-anchor="end" fill="#111827" font-weight="700" >SUMCO</text><text x="150.0" y="281.0" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="500" >素材（ウエハ）</text><rect x="154.8" y="260" width="3.2" height="19" rx="2" fill="#dc2626"/><text x="164.0" y="274.0" font-size="12" text-anchor="start" fill="#dc2626" font-weight="700" >−1.3%（赤字）</text></svg><figcaption>出典：各社の決算（期間は、下の表）。営業利益率は、営業利益÷売上高（当サイトの計算を含む）。桃色はメモリー。期間と会計基準は、そろっていません。</figcaption></figure>
+    <div class="tbl-wrap"><table class="art-table ms"><thead><tr><th>企業</th><th>期間</th><th style="text-align:right">営業利益率</th></tr></thead><tbody><tr><td data-label="企業"><span class="tv">Micron（メモリー）</span></td><td data-label="期間"><span class="tv">2026年9〜12月（会計年度27年第1四半期）</span></td><td data-label="営業利益率"><span class="tv">82.9%</span></td></tr><tr><td data-label="企業"><span class="tv">キオクシア（メモリー）</span></td><td data-label="期間"><span class="tv">2026年7〜9月</span></td><td data-label="営業利益率"><span class="tv">80.4%（前年同期 19.2%）</span></td></tr><tr><td data-label="企業"><span class="tv">NVIDIA（設計）</span></td><td data-label="期間"><span class="tv">2026年8〜10月</span></td><td data-label="営業利益率"><span class="tv">66.9%（775億÷1,158億ドル）</span></td></tr><tr><td data-label="企業"><span class="tv">TSMC（製造）</span></td><td data-label="期間"><span class="tv">2026年7〜9月</span></td><td data-label="営業利益率"><span class="tv">58.7%</span></td></tr><tr><td data-label="企業"><span class="tv">アドバンテスト（装置）</span></td><td data-label="期間"><span class="tv">2026年4〜9月、IFRS</span></td><td data-label="営業利益率"><span class="tv">54.0%</span></td></tr><tr><td data-label="企業"><span class="tv">レーザーテック（装置）</span></td><td data-label="期間"><span class="tv">2026年7〜9月</span></td><td data-label="営業利益率"><span class="tv">39.1%</span></td></tr><tr><td data-label="企業"><span class="tv">東京エレクトロン（装置）</span></td><td data-label="期間"><span class="tv">2026年4〜9月</span></td><td data-label="営業利益率"><span class="tv">30.4%</span></td></tr><tr><td data-label="企業"><span class="tv">AMD（設計）</span></td><td data-label="期間"><span class="tv">2026年7〜9月、GAAP</span></td><td data-label="営業利益率"><span class="tv">21.2%</span></td></tr><tr><td data-label="企業"><span class="tv">SUMCO（素材）</span></td><td data-label="期間"><span class="tv">2026年1〜9月の累計</span></td><td data-label="営業利益率"><span class="tv">−1.3%（営業損失44億円）</span></td></tr></tbody></table></div>
+    <ul>
+      <li><b>メモリーが、8割前後で最も高い。</b>Micronは、事業部門ごとでも、78〜89%です（モバイル・クライアント向け89%、データセンター向け86%など）。AI向けだけでなく、メモリー全体の価格が上がっています。</li>
+      <li><b>設計と先端製造は、会社で差がある。</b>NVIDIAは66.9%、TSMCは58.7%です。同じ設計でも、AMDは21.2%（GAAP）で、層の中でも差があります。</li>
+      <li><b>装置は、3〜5割。</b>検査装置のアドバンテストは54.0%、製造装置の東京エレクトロンは30.4%です。</li>
+      <li><b>素材は、赤字。</b>SUMCOは、1〜9月の累計で、売上3,325億円（前年同期比+9.2%）に対し、営業損失は44億円でした。売上総利益率は、前年同期の15.4%から、10.9%に下がっています（売上原価が+15.0%増えたため）。</li>
+    </ul>
+    <p>利益率は、景気で大きく動きます。キオクシアの営業利益率は、1年前の19.2%から、80.4%へ上がりました。Micronの売上も、前年同期の136億ドルから、636億ドル（約4.7倍）です。<b>いま高い層が、いつまでも高いとは限りません</b>。</p>
+
+    <h2>4. 「足りない」と「儲かる」は、別</h2>
+    <p>AIの需要に、供給が追いつかない層は、いくつもあります。</p>
+    <ul>
+      <li><b>製造装置（ASML）。</b>2026年7〜9月の売上は、116.6億ユーロ、粗利率は57.5%（前期54.0%）です。新品の露光装置は、113台（前期86台）でした。会社は、<b>「2027年と2028年の供給は、顧客の需要を満たせない」</b>と述べ、2029〜2030年の発注の相談もあるとしています。供給を、2027年に30%増やす計画で、2028年には、さらに30%増の可能性を検討中です。</li>
+      <li><b>ウエハ（SUMCO）。</b>300mmウエハは、AI向けの先端ロジックとメモリーで、「要求量に応えられない状況」と説明しています。しかし、2026年通期の営業損益は、33億円の赤字の見通しです。</li>
+    </ul>
+    <p>供給が足りない層でも、価格を上げられるか、設備投資が重いか、契約が長期か、で、利益への出方が変わります。<b>不足していることと、高い利益率は、別のものです</b>。</p>
+    <h3>最先端の製造は、TSMCに集まる</h3>
+    <p>TSMCの2026年7〜9月の売上は、467.2億ドル（ドル建てで前年同期比+41.2%）、営業利益率は58.7%でした。ウエハ売上の構成は、次のとおりです。</p>
+    <div class="tbl-wrap"><table class="art-table ms"><thead><tr><th>TSMCの売上（7〜9月）</th><th>ウエハ売上の構成比</th></tr></thead><tbody><tr><td data-label="TSMCの売上（7〜9月）"><span class="tv">2ナノメートル</span></td><td data-label="ウエハ売上の構成比"><span class="tv">8%</span></td></tr><tr><td data-label="TSMCの売上（7〜9月）"><span class="tv">3ナノメートル</span></td><td data-label="ウエハ売上の構成比"><span class="tv">33%</span></td></tr><tr><td data-label="TSMCの売上（7〜9月）"><span class="tv">5ナノメートル</span></td><td data-label="ウエハ売上の構成比"><span class="tv">28%</span></td></tr><tr><td data-label="TSMCの売上（7〜9月）"><span class="tv">7ナノメートル</span></td><td data-label="ウエハ売上の構成比"><span class="tv">10%</span></td></tr><tr><td data-label="TSMCの売上（7〜9月）"><span class="tv">先端（7ナノ以下）の合計</span></td><td data-label="ウエハ売上の構成比"><span class="tv">79%</span></td></tr></tbody></table></div>
+    <p class="art-fig">出典：TSMCの2026年7〜9月期の決算発表（Form 6-K）。「先端」は、7ナノメートル以下の技術。</p>
+
+    <div class="art-note"><b>運営者の見方（仮説）</b>　AIブームの利益は、<b>価格を決める力が強い層</b>（メモリー、設計、先端の製造）に先に集まり、<b>価格が契約で決まる層</b>（素材）には、遅れて効くのでは、と私は考えています。ただし、メモリーの利益率は、1年で19%から80%に動きました。層ごとに、景気への感応度が違うことが、投資で見るときのポイントだと思います。</div>
+
+    <h2>5. 何を確認するか</h2>
+    <ul>
+      <li><b>メモリーの価格と利益率。</b>Microは、次の四半期の売上を680億ドル（±15億ドル）、粗利率を約87%と見通しています。この水準が続くかが、焦点です。</li>
+      <li><b>装置の供給計画。</b>ASMLは、2027年に供給を30%増やす計画です。供給が増えれば、需給が変わります。</li>
+      <li><b>素材の利益。</b>SUMCOは、2026年通期を、売上4,395億円、営業損失33億円と見通しています（決算短信）。赤字から抜けられるかを見ます。</li>
+      <li><b>次の決算。</b>TSMCは、2027年1月ごろ（要確認）。2026年10〜12月は、売上523〜543億ドル、営業利益率56.5〜58.5%の見通しです。NVIDIAは、2027年2月ごろ（要確認）。</li>
+    </ul>
+
+    <h2>6. 前提と限界</h2>
+    <ul>
+      <li>営業利益率の期間は、そろっていません（3か月、6か月、9か月が混在）。会計基準も、日本基準・IFRS・GAAPが混ざっています。営業利益率は、営業利益÷売上高で、一部は当サイトの計算です。</li>
+      <li>各社の事業は、半導体だけではありません。層の利益率は、<b>代表的な企業の数字</b>で、層全体の平均ではありません。</li>
+      <li>ASMLは、営業利益率が、発表資料にありません。そのため、図からは外しました。</li>
+      <li>SUMCOは、台湾FSTを、2026年9月30日から連結の対象から外しています。1〜9月の累計には、FSTが含まれています。</li>
+      <li>信越化学、SK hynix、Samsung、Broadcomなどは、この記事では、数字を確認していません。</li>
+      <li>WSTSは、予測です。実績とは異なる可能性があります。</li>
+      <li>特定の銘柄の売買を勧めるものではありません。</li>
+    </ul>
+
+    <div class="art-cta">
+  <h3>気になる銘柄は、ウォッチリストで見守る</h3>
+  <p>保有前の銘柄も、価格と値動きをリストで一覧。気になる銘柄を、みんなでFIREのウォッチリストに入れておけます。</p>
+  <div class="cta-btns"><a class="btn" href="../features.html#tool-watchlist">ウォッチリストを見る</a></div>
+</div>
+<p class="art-sns">最新の記事は、<a href="https://x.com/FIRE_app_jp" target="_blank" rel="noopener me">X</a>と<a href="https://www.threads.com/@fire_app_jp" target="_blank" rel="noopener me">Threads</a>でお知らせしています。</p>
+    <h2>出典</h2><ul class="src-list"><li>WSTS「Global Semiconductor Market More Than Doubles to $1.8T in 2026, Projected to Reach $2.6T in 2027」（2026年12月1日）：<a href="https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027" target="_blank" rel="noopener">https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027</a></li><li>TSMC 2026年7〜9月期 決算発表（Form 6-K）：<a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm</a></li><li>ASML 2026年7〜9月期 決算発表（Form 6-K）：<a href="https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/0000937966/000162828026065813/pressreleasefinancialresul.htm</a></li><li>Micron 2026年9〜12月期（会計年度27年第1四半期）決算発表：<a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/" target="_blank" rel="noopener">https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/</a></li><li>SUMCO 2026年12月期 第3四半期 決算短信（2026年11月11日、適時開示）：<a href="https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261109570066.pdf" target="_blank" rel="noopener">https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261111/20261109570066.pdf</a></li><li>当サイトの記事：NVIDIA、キオクシア、装置3社、AI半導体4社の決算（各社の決算発表に基づく）：<a href="https://fire-app.jp/articles/index.html" target="_blank" rel="noopener">https://fire-app.jp/articles/index.html</a></li></ul>
+    <h2>更新履歴</h2>
+    <ul class="src-list"><li>2026年12月23日　初版</li></ul>
+    <div class="related-links rel-articles"><h3>関連記事</h3><div class="related-grid col"><a href="perovskite-solar.html">ペロブスカイト太陽電池｜長期投資家の目線</a><a href="it-bubble-nasdaq.html">ITバブル（2000年）｜Nasdaq-100が高値に戻るまで、長期投資家の目線</a><a href="prepay-vs-invest.html">繰り上げ返済と投資の早見表｜借入金利と運用利回りで、どちらが有利か</a></div></div>
+    <div class="related-links"><h3>Related</h3><div class="related-grid"><a href="index.html">コラム一覧</a><a href="../index.html">みんなでFIREについて</a><a href="../disclaimer.html">免責事項</a></div></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 120 143" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M55.2859 1.95262C57.8894 -0.650873 62.1105 -0.650875 64.714 1.95262C67.3175 4.55612 67.3175 8.77722 64.714 11.3807L50.5719 25.5228L60 34.9509L74.1421 20.8088C76.7456 18.2053 80.9667 18.2053 83.5702 20.8088C86.1737 23.4123 86.1737 27.6334 83.5702 30.2369L69.4281 44.379L83.5702 58.5212C96.5877 71.5386 96.5877 92.6441 83.5702 105.662C70.5527 118.679 49.4472 118.679 36.4297 105.662C23.4123 92.6441 23.4123 71.5386 36.4297 58.5212C39.0332 55.9177 43.2543 55.9177 45.8578 58.5212C48.4613 61.1247 48.4613 65.3458 45.8578 67.9493C38.0473 75.7597 38.0473 88.423 45.8578 96.2335C53.6683 104.044 66.3316 104.044 74.1421 96.2335C81.9526 88.423 81.9526 75.7597 74.1421 67.9493L41.1438 34.9509L27.0017 49.0931C8.77719 67.3175 8.77719 96.8652 27.0017 115.09C45.2261 133.314 74.7738 133.314 92.9983 115.09C111.223 96.8652 111.223 67.3175 92.9983 49.0931C90.3948 46.4896 90.3948 42.2685 92.9983 39.665C95.6018 37.0615 99.8229 37.0615 102.426 39.665C125.858 63.0964 125.858 101.086 102.426 124.518C78.9949 147.949 41.005 147.949 17.5736 124.518C-5.85789 101.086 -5.85789 63.0964 17.5736 39.665L55.2859 1.95262Z" fill="url(#logoGradFooterPriv)"/>
+              <defs><linearGradient id="logoGradFooterPriv" x1="-1.35284" y1="144.239" x2="79.6472" y2="-42.2614" gradientUnits="userSpaceOnUse"><stop stop-color="#FF6B9D"/><stop offset="0.38" stop-color="#E91E63"/><stop offset="0.72" stop-color="#9C27B0"/><stop offset="1" stop-color="#6A1B9A"/></linearGradient></defs>
+            </svg>
+          </div>
+          <span class="logo-text">みんなで<span class="grad-text">FIRE</span></span>
+        </div>
+        <p>Financial Independence, within REach.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-head">プロダクト</div>
+        <ul>
+          <li><a href="../index.html">トップ</a></li><li><a href="../features.html">機能紹介</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-head">コンテンツ</div>
+        <ul>
+          <li><a href="index.html">コラム一覧</a></li><li><a href="https://x.com/FIRE_app_jp" target="_blank" rel="noopener me">X</a></li><li><a href="https://www.threads.com/@fire_app_jp" target="_blank" rel="noopener me">Threads</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <div class="footer-head">法的情報</div>
+        <ul>
+          <li><a href="../terms.html">利用規約</a></li>
+          <li><a href="../privacy.html">プライバシーポリシー</a></li>
+          <li><a href="../disclaimer.html">免責事項</a></li>
+          <li><a href="../about.html">運営者情報</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 みんなでFIRE · 投資にはリスクが伴います。本サービスは投資助言・代理業ではありません。</div>
+  </div>
+</footer>
+</body>
+</html>
